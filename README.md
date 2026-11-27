@@ -1,4 +1,7 @@
-# 🛡️ UPI Sentinel — Fraud & Anomaly Detection for Transactions
+## 🌐 Live Interactive Web Portal
+👉 **[Click Here to Open Live Fraud Detection Dashboard](https://arthsuthar01.github.io/fraud-anomaly-detection-project/)**
+*(Includes Live Z-Score Simulator, Bayes' Theorem Paradox Lab, SQL Window Queries, and Real-Time Fraud Alert Engine)*# 🛡️ UPI Sentinel — Fraud & Anomaly Detection for Transactions
+
 **JG University · BTech CSE · Probability & Statistics · Project 16**
 
 A production-grade fraud detection system with a sleek Fintech-style Streamlit dashboard, rigorous statistical analysis, and real-time streaming detection.
